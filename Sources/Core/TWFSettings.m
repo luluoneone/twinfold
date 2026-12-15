@@ -443,7 +443,7 @@ NSURL *TWFAgentAppURL(void) {
     return stack;
 }
 
-// 言語。見出しはどちらの言語の画面でも「Language」（日本の人にも通じる。2026-11-19 ナオキの判断で「言語 / Language」から変更）
+// 言語。見出しはどちらの言語の画面でも「Language」（日本の人にも通じる。2026-11-19「言語 / Language」から変更）
 - (NSView *)languageRow {
     NSPopUpButton *popup = [NSPopUpButton new];
     NSString *current = [_prefs stringForKey:TWFPrefLanguage] ?: @"auto";

@@ -84,7 +84,7 @@ make_dist() {
     ditto -c -k --sequesterRsrc --keepParent "$APP" "$zip"
     cp "$MANUAL_PDF" "$MANUAL_EN_PDF" "$ROOT/dist/"
     rm -f "$ROOT/dist/SHA256SUMS.txt"
-    # チェックサムのファイルは作らない。GitHub の Releases が各ファイルの SHA-256 を表示する（2026-11-19 ナオキの判断）
+    # チェックサムのファイルは作らない。GitHub の Releases が各ファイルの SHA-256 を表示する
     echo "dist: $zip"
     (cd "$ROOT/dist" && shasum -a 256 "${zip:t}" "${MANUAL_PDF:t}" "${MANUAL_EN_PDF:t}")
 }
